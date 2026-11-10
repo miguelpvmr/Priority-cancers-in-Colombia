@@ -7,9 +7,7 @@ project:
     - file: README.md
     - title: Notebooks
       children:
-        - file: notebooks/01 Análisis_Exploratorio.ipynb
-        - file: notebooks/02 Análisis_Espacial_Preliminar.ipynb
-        - file: notebooks/03 Cáncer_Pulmón.ipynb
+        - file: notebooks/01 Stomach_Cancer.ipynb
 
 site:
   template: book-theme
