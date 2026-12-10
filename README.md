@@ -52,6 +52,7 @@ flowchart TD
     G --> I
     I --> J[Model diagnostics and DIC comparison]
     J --> K[Posterior risk summaries and disease maps]
+```
 
 ### Statistical methodology
 
@@ -61,11 +62,15 @@ Spatial dependence is represented using Queen contiguity. The departmental graph
 
 The Bayesian model assumes a Poisson likelihood:
 
-$$Y_i \sim \operatorname{Poisson}(E_i\theta_i)$$
+$$
+Y_i \sim \operatorname{Poisson}(E_i\theta_i)
+$$
 
 The covariate-adjusted BYM2 linear predictor combines fixed effects with spatially structured and unstructured random effects:
 
-$$\log(\theta_i)=\alpha+\mathbf{x}_i^\top\boldsymbol{\beta}+\sigma\left(\sqrt{1-\rho}v_i+\sqrt{\rho/s}u_i\right).$$
+$$
+\log(\theta_i)=\alpha+\mathbf{x}_i^\top\boldsymbol{\beta}+\sigma\left(\sqrt{1-\rho}v_i+\sqrt{\rho/s}u_i\right).
+$$
 
 Here, $E_i$ denotes expected deaths, $\theta_i$ the relative risk, $\sigma$ the overall residual heterogeneity, $\rho$ the mixing parameter, and $s$ the spatial scaling factor. The isolated territory receives an independent normal effect, with the connected-component scaling factor also applied in the implemented predictor.
 
@@ -74,27 +79,27 @@ Models were estimated using four chains, 1,000 warm-up iterations and 1,000 reta
 ## Key findings
 
 -   **76,122** stomach cancer deaths were recorded between 2010 and 2024; 60.95% occurred among men.
--   The largest number of deaths was observed in the 75--79 age group.
+-   The largest number of deaths was observed in the 75–79 age group.
 -   Quindío, Risaralda, Huila, Nariño and Bogotá D.C. showed mortality ratios above the national reference in all three five-year periods.
 -   Global Moran's I remained positive and statistically significant across the three periods (0.522, 0.483 and 0.445).
 
-### Posterior relative risks (baseline BYM2, 2020--2024)
+### Posterior relative risks (baseline BYM2, 2020–2024)
 
-  Territory       Posterior relative risk
-  ------------- -------------------------
-  Risaralda                         1.895
-  Quindío                           1.628
-  Huila                             1.562
-  Bogotá D.C.                       1.433
-  Nariño                            1.407
+| Territory | Posterior relative risk |
+|---|---:|
+| Risaralda | 1.895 |
+| Quindío | 1.628 |
+| Huila | 1.562 |
+| Bogotá D.C. | 1.433 |
+| Nariño | 1.407 |
 
 ### Territorial covariates
 
-  Covariate                                      Relative risk per SD   95% credible interval
-  -------------------------------------------- ---------------------- -----------------------
-  IRCA                                                          0.886            0.711--1.082
-  Barriers to healthcare access                                 1.193            1.022--1.386
-  Lack of access to an improved water source                    0.481            0.375--0.602
+| Covariate | Relative risk per SD | 95% credible interval |
+|---|---:|---:|
+| IRCA | 0.886 | 0.711–1.082 |
+| Barriers to healthcare access | 1.193 | 1.022–1.386 |
+| Lack of access to an improved water source | 0.481 | 0.375–0.602 |
 
 These estimates are conditional ecological associations, not causal effects. The inverse water-access association may reflect residual confounding rather than a protective relationship.
 
@@ -110,7 +115,7 @@ The multivariable model achieved the lowest DIC (296.88), compared with 305.78 f
 
 Clone the repository:
 
-``` bash
+```bash
 git clone https://github.com/miguelpvmr/Priority-cancers-in-Colombia.git
 cd Priority-cancers-in-Colombia
 ```
@@ -131,9 +136,9 @@ The next stage will refine the analytical pipeline through demographic adjustmen
 
 ## Author and academic supervision
 
-**Miguel Ángel Pérez Vargas**\
-B.Sc. in Data Science --- Universidad del Norte\
-Department of Mathematics, Physics and Data Science\
+**Miguel Ángel Pérez Vargas**  
+B.Sc. in Data Science — Universidad del Norte  
+Department of Mathematics, Physics and Data Science  
 Barranquilla, Colombia
 
 **Thesis advisors:** Endy Paola Salom Acosta, M.Sc., and Keyla Vanessa Alba Molina, M.Sc.
@@ -142,11 +147,11 @@ Barranquilla, Colombia
 
 If you use this research or its computational methodology, please cite the undergraduate thesis:
 
-``` bibtex
-@mastersthesis{PerezVargas2026StomachCancer,
+```bibtex
+@thesis{PerezVargas2026StomachCancer,
   author = {Pérez Vargas, Miguel Ángel},
   title = {Spatio-Temporal Analysis of Stomach Cancer Mortality in Colombia (2010--2024): A Bayesian Hierarchical Perspective},
-  school = {Universidad del Norte},
+  institution = {Universidad del Norte},
   year = {2026},
   type = {Undergraduate thesis},
   address = {Barranquilla, Colombia},
@@ -157,5 +162,3 @@ If you use this research or its computational methodology, please cite the under
 ## Research use
 
 This project is intended for academic research and exploratory public health analysis. Its estimates should not be used as the sole basis for clinical decisions or definitive territorial resource allocation.
-
-\`\`\`
