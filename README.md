@@ -137,7 +137,7 @@ The next stage will refine the analytical pipeline through demographic adjustmen
 ## Author and academic supervision
 
 **Miguel Ángel Pérez Vargas**  
-B.Sc. in Data Science — Universidad del Norte  
+B.Sc. Candidate in Data Science — Universidad del Norte   
 Department of Mathematics, Physics and Data Science  
 Barranquilla, Colombia
 
