@@ -63,7 +63,7 @@ Spatial dependence is represented using Queen contiguity. The departmental graph
 The Bayesian model assumes a Poisson likelihood:
 
 $$
-Y_i \sim \operatorname{Poisson}(E_i\theta_i)
+Y_i \sim \mathrm{Poisson}(E_i\theta_i)
 $$
 
 The covariate-adjusted BYM2 linear predictor combines fixed effects with spatially structured and unstructured random effects:
